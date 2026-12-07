@@ -1,0 +1,26 @@
+{
+  "name": "campusloop-rewards",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "contract:compile": "hardhat compile",
+    "contract:deploy:sepolia": "hardhat run scripts/deploy.cjs --network sepolia"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.26.3",
+    "solc": "^0.8.24",
+    "vite": "^6.3.5"
+  }
+}
